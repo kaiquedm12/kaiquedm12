@@ -1,27 +1,8 @@
 <div align="center">
 
-```text
-                             kaique@demetrio ─────────────────────────────────────────
-                             Role: ............................... Full Stack Developer
-╭────────────────────────╮   Education: .......................... Computer Engineering
-│ ● ● ●                  │   Work: .......................................... Controlle
-├────────────────────────┤   Focus: ............... REST APIs, Architecture, Automation
-│                        │
-│  ██╗  ██╗██████╗       │   Languages.Programming: .......... Java, JS, TS, C#, Python
-│  ██║ ██╔╝██╔══██╗      │   Languages.Real: ...................... Portuguese, English
-│  █████╔╝ ██║  ██║      │   Back-End: .............. Spring, Node.js, Express, FastAPI
-│  ██╔═██╗ ██║  ██║      │   Front-End: ................................ React, Next.js
-│  ██║  ██╗██████╔╝      │   Databases: ................... PostgreSQL, MySQL, Supabase
-│  ╚═╝  ╚═╝╚═════╝       │   DevOps: ........................ Docker, Git, Linux, Maven
-│                        │   IDE: .............................. IntelliJ IDEA, VS Code
-│  $ ./ship --features   │
-│  > building...         │   Learning: ........................ Cloud, Architecture, AI
-│                        │
-╰────────────────────────╯   ─ Contact ────────────────────────────────────────────────
-                             Email: .............................. kaiquedm12@gmail.com
-                             LinkedIn: ................................ kaique-demetrio
-                             Instagram: .............................. @kaique.demetrio
-```
+<img src="./profile-terminal.svg" alt="Developer Profile" width="100%"/>
+
+<br><br>
 
 <a href="https://www.linkedin.com/in/kaique-demetrio-50a239267/">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -45,9 +26,9 @@
 
 <div align="center">
 
-```text
+<pre>
 ─ GitHub Stats ─────────────────────────────────────────────────────────────
-```
+</pre>
 
 <img height="170" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaiquedm12&theme=tokyonight"/>
 <img height="170" alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaiquedm12&theme=tokyonight"/>
