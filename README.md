@@ -1,125 +1,59 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:2563EB&text=Kaique%20Demetrio&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=%20Developer%20|%20Computer%20Engineering%20Student&descAlignY=55"/>
+```text
+                             kaique@demetrio ─────────────────────────────────────────
+                             Role: ............................... Full Stack Developer
+╭────────────────────────╮   Education: .......................... Computer Engineering
+│ ● ● ●                  │   Work: .......................................... Controlle
+├────────────────────────┤   Focus: ............... REST APIs, Architecture, Automation
+│                        │
+│  ██╗  ██╗██████╗       │   Languages.Programming: .......... Java, JS, TS, C#, Python
+│  ██║ ██╔╝██╔══██╗      │   Languages.Real: ...................... Portuguese, English
+│  █████╔╝ ██║  ██║      │   Back-End: .............. Spring, Node.js, Express, FastAPI
+│  ██╔═██╗ ██║  ██║      │   Front-End: ................................ React, Next.js
+│  ██║  ██╗██████╔╝      │   Databases: ................... PostgreSQL, MySQL, Supabase
+│  ╚═╝  ╚═╝╚═════╝       │   DevOps: ........................ Docker, Git, Linux, Maven
+│                        │   IDE: .............................. IntelliJ IDEA, VS Code
+│  $ ./ship --features   │
+│  > building...         │   Learning: ........................ Cloud, Architecture, AI
+│                        │
+╰────────────────────────╯   ─ Contact ────────────────────────────────────────────────
+                             Email: .............................. kaiquedm12@gmail.com
+                             LinkedIn: ................................ kaique-demetrio
+                             Instagram: .............................. @kaique.demetrio
+```
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Developer;Node.js+Backend;React+%2B+Next.js;Always+Learning+New+Technologies"/>
+<a href="https://www.linkedin.com/in/kaique-demetrio-50a239267/">
+  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:kaiquedm12@gmail.com">
+  <img alt="Email" src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/kaique.demetrio/">
+  <img alt="Instagram" src="https://img.shields.io/badge/Instagram-6366F1?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=kaiquedm12&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+<img alt="Followers" src="https://img.shields.io/github/followers/kaiquedm12?style=flat-square&color=4F46E5"/>
+<img alt="Stars" src="https://img.shields.io/github/stars/kaiquedm12?style=flat-square&color=6366F1"/>
+
+</div>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=kaiquedm12&style=for-the-badge&color=2563EB"/>
-
-<img src="https://img.shields.io/github/followers/kaiquedm12?style=for-the-badge&color=2563EB"/>
-
-<img src="https://img.shields.io/github/stars/kaiquedm12?style=for-the-badge&color=2563EB"/>
-
-</div>
-
----
-
-# 👋 About Me
-
-<img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
-
-### Hello!
-
-I'm **Kaique Demetrio**, a **Back-End Developer** and **Computer Engineering Student** passionate about creating scalable applications and solving real-world problems through software.
-
-Currently focusing on:
-- 🎓 Computer Engineering Student
-- 💼 Developer
-- 🚀 Passionate about scalable software
-- ☁️ Learning Cloud & Software Architecture
-- 🤖 Interested in AI and Backend Development
-
-I enjoy designing REST APIs, studying software architecture, automation, and building Full Stack applications.
-
-<br clear="right"/>
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,js,ts,cs,python"/>
-</p>
-
-### Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi"/>
-</p>
-
-### Frontend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs"/>
-</p>
-
-### Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase"/>
-</p>
-
-### DevOps & Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea,maven,postman"/>
-</p>
-
----
-
-# 📊 GitHub Stats
-
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaiquedm12&theme=tokyonight"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaiquedm12&theme=tokyonight"/>
+```text
+─ GitHub Stats ─────────────────────────────────────────────────────────────
+```
 
-</div>
+<img height="170" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaiquedm12&theme=tokyonight"/>
+<img height="170" alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaiquedm12&theme=tokyonight"/>
 
-<div align="center">
+<br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaiquedm12&theme=tokyonight"/>
-
-</div>
-
----
-
-# 🌎 Connect With Me
-
-<div align="center">
-
-<a href="mailto:kaiquedm12@gmail.com">
-
-<img src="https://skillicons.dev/icons?i=gmail"/>
-
-</a>
-
-<a href="https://www.linkedin.com/in/kaique-demetrio-50a239267/">
-
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-
-</a>
-
-<a href="https://www.instagram.com/kaique.demetrio/">
-
-<img src="https://skillicons.dev/icons?i=instagram"/>
-
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 💙 Thanks for visiting!
-
-*"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0F172A,100:2563EB"/>
+<img alt="Streak Stats" src="https://streak-stats.demolab.com?user=kaiquedm12&hide_border=true&background=00000000&ring=3B82F6&fire=6366F1&currStreakNum=64748B&sideNums=64748B&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=94A3B8&stroke=CBD5E1"/>
 
 </div>
